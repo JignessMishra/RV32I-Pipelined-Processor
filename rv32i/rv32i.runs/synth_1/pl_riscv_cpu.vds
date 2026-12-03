@@ -1,0 +1,392 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-dec-2027.
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 07:29:37 UTC 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Fri Dec  4 00:45:08 2026
+# Process ID         : 9785
+# Current directory  : /home/jigness_mishra/Personal_projects/rv32i_pipelined/rv32i/rv32i.runs/synth_1
+# Command line       : vivado -log pl_riscv_cpu.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source pl_riscv_cpu.tcl
+# Log file           : /home/jigness_mishra/Personal_projects/rv32i_pipelined/rv32i/rv32i.runs/synth_1/pl_riscv_cpu.vds
+# Journal file       : /home/jigness_mishra/Personal_projects/rv32i_pipelined/rv32i/rv32i.runs/synth_1/vivado.jou
+# Running On         : jignessmishra-Victus
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04.1 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency      : 1890.111 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 15832 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20127 MB
+# Available Virtual  : 14886 MB
+#-----------------------------------------------------------
+source pl_riscv_cpu.tcl -notrace
+Command: synth_design -top pl_riscv_cpu -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9866
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2341.328 ; gain = 531.672 ; free physical = 3951 ; free virtual = 12922
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'pl_riscv_cpu' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/pl_riscv_cpu.v:4]
+INFO: [Synth 8-6157] synthesizing module 'riscv_cpu' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/riscv_cpu.v:4]
+INFO: [Synth 8-6157] synthesizing module 'hazard_unit' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/hazard_unit.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'hazard_unit' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/hazard_unit.v:3]
+INFO: [Synth 8-6157] synthesizing module 'datapath' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/datapath.v:3]
+INFO: [Synth 8-6157] synthesizing module 'reset_ff' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/reset_ff.v:4]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'reset_ff' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/reset_ff.v:4]
+INFO: [Synth 8-6157] synthesizing module 'adder' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/adder.v:4]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'adder' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/adder.v:4]
+INFO: [Synth 8-6157] synthesizing module 'pl_reg_fd' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_fd.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pl_reg_fd' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_fd.v:3]
+INFO: [Synth 8-6157] synthesizing module 'controller' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/controller.v:3]
+INFO: [Synth 8-6157] synthesizing module 'main_decoder' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/main_decoder.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'main_decoder' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/main_decoder.v:3]
+INFO: [Synth 8-6157] synthesizing module 'alu_decoder' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu_decoder.v:4]
+INFO: [Synth 8-226] default block is never used [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu_decoder.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'alu_decoder' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu_decoder.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'controller' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/controller.v:3]
+INFO: [Synth 8-6157] synthesizing module 'imm_extend' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/imm_extend.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'imm_extend' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/imm_extend.v:3]
+INFO: [Synth 8-6157] synthesizing module 'reg_file' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/reg_file.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'reg_file' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/reg_file.v:7]
+INFO: [Synth 8-6157] synthesizing module 'pl_reg_de' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_de.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pl_reg_de' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_de.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mux2' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/mux2.v:4]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mux2' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/mux2.v:4]
+INFO: [Synth 8-6157] synthesizing module 'alu' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu.v:4]
+INFO: [Synth 8-6157] synthesizing module 'branching_unit' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/branching_unit.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'branching_unit' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/branching_unit.v:4]
+INFO: [Synth 8-6157] synthesizing module 'pl_reg_em' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_em.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pl_reg_em' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_em.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pl_reg_mw' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_mw.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pl_reg_mw' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_mw.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mux4' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/mux4.v:4]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mux4' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/mux4.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'datapath' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/datapath.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'riscv_cpu' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/riscv_cpu.v:4]
+INFO: [Synth 8-6157] synthesizing module 'instr_mem' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/instr_mem.v:4]
+INFO: [Synth 8-3876] $readmem data file 'rv32i_test.hex' is read successfully [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/instr_mem.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'instr_mem' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/instr_mem.v:4]
+INFO: [Synth 8-6157] synthesizing module 'data_mem' [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'data_mem' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'pl_riscv_cpu' (0#1) [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/pl_riscv_cpu.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[31] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[30] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[29] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[28] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[27] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[26] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[25] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[24] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[23] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[22] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[21] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[20] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[19] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[18] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[17] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[16] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[15] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[14] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[13] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[12] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[11] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[10] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[9] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[8] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port wr_addr[7] in module data_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v:4]
+WARNING: [Synth 8-7129] Port instr_addr[1] in module instr_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/instr_mem.v:4]
+WARNING: [Synth 8-7129] Port instr_addr[0] in module instr_mem is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/instr_mem.v:4]
+WARNING: [Synth 8-7129] Port funct3[2] in module main_decoder is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/main_decoder.v:3]
+WARNING: [Synth 8-7129] Port funct3[1] in module main_decoder is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/main_decoder.v:3]
+WARNING: [Synth 8-7129] Port funct3[0] in module main_decoder is either unconnected or has no load [/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/main_decoder.v:3]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 2432.266 ; gain = 622.609 ; free physical = 3850 ; free virtual = 12831
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2450.078 ; gain = 640.422 ; free physical = 3846 ; free virtual = 12828
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2450.078 ; gain = 640.422 ; free physical = 3846 ; free virtual = 12828
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2466.992 ; gain = 657.336 ; free physical = 3815 ; free virtual = 12811
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   33 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 4     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 3     
++---Registers : 
+	               32 Bit    Registers := 14    
+	                5 Bit    Registers := 5     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 11    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 13    
+	   3 Input   32 Bit        Muxes := 3     
+	   4 Input   32 Bit        Muxes := 1     
+	   3 Input   16 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 3     
+	   3 Input    8 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2687.078 ; gain = 877.422 ; free physical = 3601 ; free virtual = 12620
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-------------+------------+---------------+----------------+
+|Module Name  | RTL Object | Depth x Width | Implemented As | 
++-------------+------------+---------------+----------------+
+|instr_mem    | instr_ram  | 128x28        | LUT            | 
+|pl_riscv_cpu | p_0_out    | 128x28        | LUT            | 
++-------------+------------+---------------+----------------+
+
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++-------------+------------------------------+----------------+----------------------+---------------+
+|Module Name  | RTL Object                   | Inference      | Size (Depth x Width) | Primitives    | 
++-------------+------------------------------+----------------+----------------------+---------------+
+|pl_riscv_cpu | rvcpu/dp/rf/reg_file_arr_reg | User Attribute | 32 x 32              | RAM32M x 12   | 
+|pl_riscv_cpu | datamem/mem_b3_reg           | User Attribute | 32 x 8               | RAM32X1S x 8  | 
+|pl_riscv_cpu | datamem/mem_b2_reg           | User Attribute | 32 x 8               | RAM32X1S x 8  | 
+|pl_riscv_cpu | datamem/mem_b1_reg           | User Attribute | 32 x 8               | RAM32X1S x 8  | 
+|pl_riscv_cpu | datamem/mem_b0_reg           | User Attribute | 32 x 8               | RAM32X1S x 8  | 
++-------------+------------------------------+----------------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 2690.047 ; gain = 880.391 ; free physical = 3601 ; free virtual = 12620
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++-------------+------------------------------+----------------+----------------------+---------------+
+|Module Name  | RTL Object                   | Inference      | Size (Depth x Width) | Primitives    | 
++-------------+------------------------------+----------------+----------------------+---------------+
+|pl_riscv_cpu | rvcpu/dp/rf/reg_file_arr_reg | User Attribute | 32 x 32              | RAM32M x 12   | 
+|pl_riscv_cpu | datamem/mem_b3_reg           | User Attribute | 32 x 8               | RAM32X1S x 8  | 
+|pl_riscv_cpu | datamem/mem_b2_reg           | User Attribute | 32 x 8               | RAM32X1S x 8  | 
+|pl_riscv_cpu | datamem/mem_b1_reg           | User Attribute | 32 x 8               | RAM32X1S x 8  | 
+|pl_riscv_cpu | datamem/mem_b0_reg           | User Attribute | 32 x 8               | RAM32X1S x 8  | 
++-------------+------------------------------+----------------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 2690.047 ; gain = 880.391 ; free physical = 3601 ; free virtual = 12621
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2819.859 ; gain = 1010.203 ; free physical = 3495 ; free virtual = 12538
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2819.859 ; gain = 1010.203 ; free physical = 3495 ; free virtual = 12538
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2819.859 ; gain = 1010.203 ; free physical = 3495 ; free virtual = 12538
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2819.859 ; gain = 1010.203 ; free physical = 3495 ; free virtual = 12538
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2819.859 ; gain = 1010.203 ; free physical = 3494 ; free virtual = 12537
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2819.859 ; gain = 1010.203 ; free physical = 3494 ; free virtual = 12537
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    41|
+|3     |LUT1     |    32|
+|4     |LUT2     |    41|
+|5     |LUT3     |   160|
+|6     |LUT4     |    78|
+|7     |LUT5     |   183|
+|8     |LUT6     |   570|
+|9     |MUXF7    |    16|
+|10    |RAM32M   |    10|
+|11    |RAM32X1D |     4|
+|12    |RAM32X1S |    32|
+|13    |FDRE     |   491|
+|14    |IBUF     |    67|
+|15    |OBUF     |   225|
++------+---------+------+
+
+Report Instance Areas: 
++------+-------------------+----------+------+
+|      |Instance           |Module    |Cells |
++------+-------------------+----------+------+
+|1     |top                |          |  1951|
+|2     |  datamem          |data_mem  |    48|
+|3     |  rvcpu            |riscv_cpu |  1610|
+|4     |    dp             |datapath  |  1610|
+|5     |      alu_inst     |alu       |    32|
+|6     |      branch_adder |adder     |     8|
+|7     |      pcadd4       |adder_0   |     8|
+|8     |      pcreg        |reset_ff  |   105|
+|9     |      plde         |pl_reg_de |   788|
+|10    |      plem         |pl_reg_em |   266|
+|11    |      plfd         |pl_reg_fd |   173|
+|12    |      plmw         |pl_reg_mw |   199|
+|13    |      rf           |reg_file  |    15|
++------+-------------------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2819.859 ; gain = 1010.203 ; free physical = 3494 ; free virtual = 12537
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 30 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2819.859 ; gain = 1010.203 ; free physical = 3494 ; free virtual = 12535
+Synthesis Optimization Complete : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 2822.828 ; gain = 1010.203 ; free physical = 3494 ; free virtual = 12535
+INFO: [Netlist 29-5289] Load Part complete. Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2825.797 ; gain = 2.969 ; free physical = 3490 ; free virtual = 12538 . Actual Allocated Memory (MB) = 1387.77 ; Actual Memory Gain (MB) = 0.71 .
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-5289] Open Synthesis Results complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:00.24 . Memory (MB): peak = 2837.703 ; gain = 11.906 ; free physical = 3643 ; free virtual = 12693 . Actual Allocated Memory (MB) = 1398.02 ; Actual Memory Gain (MB) = 9.95 .
+INFO: [Netlist 29-5289] Setting Enhanced DCP Attributes complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2837.703 ; gain = 0.000 ; free physical = 3643 ; free virtual = 12693 . Actual Allocated Memory (MB) = 1398.02 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Netlist complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:00.24 . Memory (MB): peak = 2837.703 ; gain = 11.906 ; free physical = 3643 ; free virtual = 12693 . Actual Allocated Memory (MB) = 1398.02 ; Actual Memory Gain (MB) = 9.95 .
+INFO: [Netlist 29-5289] DCP Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2837.703 ; gain = 0.000 ; free physical = 3643 ; free virtual = 12693 . Actual Allocated Memory (MB) = 1398.02 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Edif Stitching complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2837.703 ; gain = 0.000 ; free physical = 3643 ; free virtual = 12693 . Actual Allocated Memory (MB) = 1398.02 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Constraints 18-14654] Skipping HD inserted LUT1 Buffers
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2885.727 ; gain = 48.023 ; free physical = 3634 ; free virtual = 12685
+INFO: [Netlist 29-17] Analyzing 103 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Netlist 29-5289] Process Internal Macro Cells complete. Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2885.727 ; gain = 0.000 ; free physical = 3634 ; free virtual = 12685 . Actual Allocated Memory (MB) = 1399.83 ; Actual Memory Gain (MB) = 0.22 .
+INFO: [Netlist 29-5289] Finish Netlist Setup complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2885.727 ; gain = 0.000 ; free physical = 3631 ; free virtual = 12682 . Actual Allocated Memory (MB) = 1400.02 ; Actual Memory Gain (MB) = 0.19 .
+INFO: [Netlist 29-5289] Post Process Netlist complete. Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.1 . Memory (MB): peak = 2885.727 ; gain = 0.000 ; free physical = 3613 ; free virtual = 12664 . Actual Allocated Memory (MB) = 1400.48 ; Actual Memory Gain (MB) = 0.88 .
+INFO: [Netlist 29-5289] Open And Process Netlist complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:00.5 . Memory (MB): peak = 2885.727 ; gain = 62.898 ; free physical = 3613 ; free virtual = 12664 . Actual Allocated Memory (MB) = 1400.48 ; Actual Memory Gain (MB) = 13.42 .
+INFO: [Netlist 29-5289] Extract Resynth RTDs complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2885.727 ; gain = 0.000 ; free physical = 3612 ; free virtual = 12664 . Actual Allocated Memory (MB) = 1400.48 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Create Floor Plan complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2902.570 ; gain = 16.844 ; free physical = 3618 ; free virtual = 12656 . Actual Allocated Memory (MB) = 1416.76 ; Actual Memory Gain (MB) = 16.28 .
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Netlist 29-5289] Process Design Block Model complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2902.570 ; gain = 0.000 ; free physical = 3618 ; free virtual = 12656 . Actual Allocated Memory (MB) = 1416.76 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Initializing Timer complete. Time (s): cpu = 00:00:00.54 ; elapsed = 00:00:00.65 . Memory (MB): peak = 2974.016 ; gain = 71.445 ; free physical = 3526 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.28 ; Actual Memory Gain (MB) = 90.52 .
+INFO: [Netlist 29-5289] Read Constraints -> Update AIE/NOC connections complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2974.016 ; gain = 0.000 ; free physical = 3526 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.28 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (early) complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2975.016 ; gain = 1.000 ; free physical = 3525 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.34 ; Actual Memory Gain (MB) = 0.06 .
+INFO: [Netlist 29-5289] Read Constraints -> Shape Building complete. Time (s): cpu = 00:00:00.31 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3032.043 ; gain = 57.027 ; free physical = 3525 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.64 ; Actual Memory Gain (MB) = 0.31 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3032.043 ; gain = 0.000 ; free physical = 3524 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.64 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Early XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3032.043 ; gain = 0.000 ; free physical = 3524 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.65 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Normal XDC complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3032.043 ; gain = 0.000 ; free physical = 3524 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.65 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Late XDC complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3032.043 ; gain = 0.000 ; free physical = 3524 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.65 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Netlist 29-5289] Read Constraints -> Read Chipscope complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3032.043 ; gain = 0.000 ; free physical = 3524 ; free virtual = 12580 . Actual Allocated Memory (MB) = 1507.64 ; Actual Memory Gain (MB) = 0.00 .
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 14 load pin(s).
+INFO: [Netlist 29-5289] Read Constraints -> Run MLO (late) complete. Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3055.855 ; gain = 23.812 ; free physical = 3523 ; free virtual = 12579 . Actual Allocated Memory (MB) = 1508.24 ; Actual Memory Gain (MB) = 0.60 .
+INFO: [Netlist 29-5289] Read Constraints (total) complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.95 . Memory (MB): peak = 3055.855 ; gain = 153.285 ; free physical = 3523 ; free virtual = 12579 . Actual Allocated Memory (MB) = 1508.24 ; Actual Memory Gain (MB) = 91.48 .
+INFO: [Netlist 29-5289] Finish Opening Design complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3055.855 ; gain = 0.000 ; free physical = 3523 ; free virtual = 12579 . Actual Allocated Memory (MB) = 1508.32 ; Actual Memory Gain (MB) = 0.05 .
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3055.855 ; gain = 0.000 ; free physical = 3523 ; free virtual = 12579
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 46 instances were transformed.
+  RAM32M => RAM32M (inverted pins: WCLK) (RAMD32(x6), RAMS32(x2)): 10 instances
+  RAM32X1D => RAM32X1D (inverted pins: WCLK) (RAMD32(x2)): 4 instances
+  RAM32X1S => RAM32X1S (RAMS32): 32 instances
+
+Synth Design complete | Checksum: 54e4b4ff
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+82 Infos, 30 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:34 ; elapsed = 00:00:33 . Memory (MB): peak = 3058.824 ; gain = 1253.137 ; free physical = 3531 ; free virtual = 12580
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2051.106; main = 2051.106; forked = 296.370
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3786.488; main = 3058.828; forked = 1127.453
+INFO: [Vivado 12-29895] Writing design checkpoint to DCP format
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3082.836 ; gain = 0.000 ; free physical = 3516 ; free virtual = 12576
+INFO: [Common 17-1381] The checkpoint '/home/jigness_mishra/Personal_projects/rv32i_pipelined/rv32i/rv32i.runs/synth_1/pl_riscv_cpu.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file pl_riscv_cpu_utilization_synth.rpt -pb pl_riscv_cpu_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 00:45:49 2026...

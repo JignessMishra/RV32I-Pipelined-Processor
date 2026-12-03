@@ -1,0 +1,42 @@
+// controller.v - controller for RISC-V CPU
+
+module controller (
+    input  [6:0]  op,
+    input  [2:0]  funct3,
+    input         funct7b5,
+    output [1:0]  ResultSrc,
+    output        MemWrite, Branch, ALUSrc,
+    output        RegWrite, Jump, Jalr,
+    output [2:0]  ImmSrc,
+    output        PC_SrcA,
+    output        IsLui,      
+    output [3:0]  ALUControl
+);
+
+wire [1:0] ALUOp;
+
+main_decoder md (
+    .op         (op), 
+    .funct3     (funct3),
+    .ResultSrc  (ResultSrc), 
+    .MemWrite   (MemWrite), 
+    .Branch     (Branch),
+    .ALUSrc     (ALUSrc), 
+    .RegWrite   (RegWrite), 
+    .Jump       (Jump), 
+    .Jalr       (Jalr),
+    .ImmSrc     (ImmSrc), 
+    .PC_SrcA    (PC_SrcA), 
+    .IsLui      (IsLui),      
+    .ALUOp      (ALUOp)
+);
+
+alu_decoder ad (
+    .opb5       (op[5]), 
+    .funct3     (funct3), 
+    .funct7b5   (funct7b5), 
+    .ALUOp      (ALUOp), 
+    .ALUControl (ALUControl)
+);
+
+endmodule

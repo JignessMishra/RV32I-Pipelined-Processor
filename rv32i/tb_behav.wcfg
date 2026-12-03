@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="999,995 ps"></ZoomStartTime>
+      <ZoomEndTime time="1,000,001 ps"></ZoomEndTime>
+      <Cursor1Time time="1,000,000 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="276"></NameColumnWidth>
+      <ValueColumnWidth column_width="120"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="62" />
+   <wvobject type="logic" fp_name="/tb/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb/reset">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb/Ext_MemWrite">
+      <obj_property name="ElementShortName">Ext_MemWrite</obj_property>
+      <obj_property name="ObjectShortName">Ext_MemWrite</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/Ext_WriteData">
+      <obj_property name="ElementShortName">Ext_WriteData[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Ext_WriteData[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/Ext_DataAdr">
+      <obj_property name="ElementShortName">Ext_DataAdr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Ext_DataAdr[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/WriteData">
+      <obj_property name="ElementShortName">WriteData[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WriteData[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/DataAdr">
+      <obj_property name="ElementShortName">DataAdr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DataAdr[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/ReadData">
+      <obj_property name="ElementShortName">ReadData[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ReadData[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb/MemWrite">
+      <obj_property name="ElementShortName">MemWrite</obj_property>
+      <obj_property name="ObjectShortName">MemWrite</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/PCW">
+      <obj_property name="ElementShortName">PCW[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PCW[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/Result">
+      <obj_property name="ElementShortName">Result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Result[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/DataAdrW">
+      <obj_property name="ElementShortName">DataAdrW[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DataAdrW[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/WriteDataW">
+      <obj_property name="ElementShortName">WriteDataW[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WriteDataW[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/fault_instrs">
+      <obj_property name="ElementShortName">fault_instrs[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fault_instrs[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/i">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/fw">
+      <obj_property name="ElementShortName">fw[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fw[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/flag">
+      <obj_property name="ElementShortName">flag[31:0]</obj_property>
+      <obj_property name="ObjectShortName">flag[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/TIMEOUT_NS">
+      <obj_property name="ElementShortName">TIMEOUT_NS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">TIMEOUT_NS[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/ADDI_x0">
+      <obj_property name="ElementShortName">ADDI_x0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ADDI_x0[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/ADDI">
+      <obj_property name="ElementShortName">ADDI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ADDI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SLLI">
+      <obj_property name="ElementShortName">SLLI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SLLI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SLTI">
+      <obj_property name="ElementShortName">SLTI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SLTI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SLTIU">
+      <obj_property name="ElementShortName">SLTIU[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SLTIU[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/XORI">
+      <obj_property name="ElementShortName">XORI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XORI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SRLI">
+      <obj_property name="ElementShortName">SRLI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SRLI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SRAI">
+      <obj_property name="ElementShortName">SRAI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SRAI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/ORI">
+      <obj_property name="ElementShortName">ORI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ORI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/ANDI">
+      <obj_property name="ElementShortName">ANDI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ANDI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/ADD">
+      <obj_property name="ElementShortName">ADD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ADD[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SUB">
+      <obj_property name="ElementShortName">SUB[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SUB[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SLL">
+      <obj_property name="ElementShortName">SLL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SLL[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SLT">
+      <obj_property name="ElementShortName">SLT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SLT[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SLTU">
+      <obj_property name="ElementShortName">SLTU[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SLTU[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/XOR">
+      <obj_property name="ElementShortName">XOR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XOR[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SRL">
+      <obj_property name="ElementShortName">SRL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SRL[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SRA">
+      <obj_property name="ElementShortName">SRA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SRA[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/OR">
+      <obj_property name="ElementShortName">OR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">OR[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/AND">
+      <obj_property name="ElementShortName">AND[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AND[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/LUI">
+      <obj_property name="ElementShortName">LUI[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LUI[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/AUIPC">
+      <obj_property name="ElementShortName">AUIPC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AUIPC[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SB">
+      <obj_property name="ElementShortName">SB[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SB[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SH">
+      <obj_property name="ElementShortName">SH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SH[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/SW">
+      <obj_property name="ElementShortName">SW[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SW[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/LB">
+      <obj_property name="ElementShortName">LB[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LB[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/LH">
+      <obj_property name="ElementShortName">LH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LH[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/LW">
+      <obj_property name="ElementShortName">LW[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LW[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/LBU">
+      <obj_property name="ElementShortName">LBU[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LBU[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/LHU">
+      <obj_property name="ElementShortName">LHU[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LHU[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BLT_IN">
+      <obj_property name="ElementShortName">BLT_IN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BLT_IN[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BLT_OUT">
+      <obj_property name="ElementShortName">BLT_OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BLT_OUT[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BGE_IN">
+      <obj_property name="ElementShortName">BGE_IN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BGE_IN[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BGE_OUT">
+      <obj_property name="ElementShortName">BGE_OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BGE_OUT[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BLTU_IN">
+      <obj_property name="ElementShortName">BLTU_IN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BLTU_IN[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BLTU_OUT">
+      <obj_property name="ElementShortName">BLTU_OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BLTU_OUT[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BGEU_IN">
+      <obj_property name="ElementShortName">BGEU_IN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BGEU_IN[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BGEU_OUT">
+      <obj_property name="ElementShortName">BGEU_OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BGEU_OUT[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BNE_IN">
+      <obj_property name="ElementShortName">BNE_IN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BNE_IN[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BNE_OUT">
+      <obj_property name="ElementShortName">BNE_OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BNE_OUT[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BEQ_IN">
+      <obj_property name="ElementShortName">BEQ_IN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BEQ_IN[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/BEQ_OUT">
+      <obj_property name="ElementShortName">BEQ_OUT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BEQ_OUT[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/JALR">
+      <obj_property name="ElementShortName">JALR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">JALR[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb/JAL">
+      <obj_property name="ElementShortName">JAL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">JAL[31:0]</obj_property>
+   </wvobject>
+</wave_config>

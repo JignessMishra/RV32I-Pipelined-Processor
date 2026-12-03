@@ -1,0 +1,27 @@
+0.7
+2020.2
+Nov  7 2026
+07:31:13
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/adder.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu.v,,adder,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu_decoder.v,,alu,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/alu_decoder.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/branching_unit.v,,alu_decoder,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/branching_unit.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/controller.v,,branching_unit,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/controller.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v,,controller,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/datapath.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/hazard_unit.v,,datapath,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/hazard_unit.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/imm_extend.v,,hazard_unit,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/imm_extend.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/instr_mem.v,,imm_extend,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/main_decoder.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/mux2.v,,main_decoder,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/mux2.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/mux4.v,,mux2,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/mux4.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_de.v,,mux4,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_de.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_em.v,,pl_reg_de,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_em.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_fd.v,,pl_reg_em,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_fd.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_mw.v,,pl_reg_fd,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/pl_reg_mw.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/pl_riscv_cpu.v,,pl_reg_mw,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/reg_file.v,1796320407,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/reset_ff.v,,reg_file,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/reset_ff.v,1796317597,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/riscv_cpu.v,,reset_ff,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/data_mem.v,1796320205,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/datapath.v,,data_mem,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/instr_mem.v,1796320219,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/main_decoder.v,,instr_mem,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/pl_riscv_cpu.v,1796320231,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/components/reg_file.v,,pl_riscv_cpu,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/code/riscv_cpu.v,1796320363,verilog,,/home/jigness_mishra/Personal_projects/rv32i_pipelined/test/tb.v,,riscv_cpu,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/rv32i/rv32i.sim/sim_1/behav/xsim/glbl.v,1789319833,verilog,,,,glbl,,,,,,,,
+/home/jigness_mishra/Personal_projects/rv32i_pipelined/test/tb.v,1796321669,verilog,,,,tb,,,../../../../../../../Xilinx/2026.2/data/rsb/busdef,,,,,
