@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.2 (lin64) Build 6713330 Sat Nov 07 07:29:37 UTC 2026
-| Date         : Fri Dec  4 00:45:49 2026
+| Date         : Fri Dec  4 01:14:12 2026
 | Host         : jignessmishra-Victus running 64-bit Ubuntu 26.04.1 LTS
 | Command      : report_utilization -file pl_riscv_cpu_utilization_synth.rpt -pb pl_riscv_cpu_utilization_synth.pb
 | Design       : pl_riscv_cpu

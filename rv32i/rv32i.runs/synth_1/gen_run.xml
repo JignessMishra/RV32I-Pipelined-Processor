@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1796325304">
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1796327011">
   <File Type="VDS-TIMING-PB" Name="pl_riscv_cpu_timing_summary_synth.pb"/>
   <File Type="VDS-TIMINGSUMMARY" Name="pl_riscv_cpu_timing_summary_synth.rpt"/>
-  <File Type="PA-TCL" Name="pl_riscv_cpu.tcl"/>
   <File Type="RDS-DCP" Name="pl_riscv_cpu.dcp"/>
-  <File Type="REPORTS-TCL" Name="pl_riscv_cpu_reports.tcl"/>
-  <File Type="RDS-RDS" Name="pl_riscv_cpu.vds"/>
-  <File Type="RDS-PROPCONSTRS" Name="pl_riscv_cpu_drc_synth.rpt"/>
-  <File Type="RDS-UTIL" Name="pl_riscv_cpu_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="pl_riscv_cpu_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="pl_riscv_cpu_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="pl_riscv_cpu_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="pl_riscv_cpu.vds"/>
+  <File Type="REPORTS-TCL" Name="pl_riscv_cpu_reports.tcl"/>
+  <File Type="PA-TCL" Name="pl_riscv_cpu.tcl"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PPRDIR/../code/components/adder.v">
