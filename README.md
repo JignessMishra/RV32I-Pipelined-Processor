@@ -2,6 +2,8 @@
 
 A 32-bit RISC-V (RV32I) processor implemented in Verilog HDL using a classic five-stage pipelined architecture.
 
+I had initially made this thing for eYRC 2026-27 and now I passed a few files through AI and made it work for vivado
+
 This project explores computer architecture, digital design, RTL development, and processor microarchitecture.
 
 ## Architecture
