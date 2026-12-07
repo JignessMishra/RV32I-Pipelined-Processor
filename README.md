@@ -6,9 +6,15 @@ I had initially made this thing for eYRC 2026-27 and now I passed a few files th
 
 This project explores computer architecture, digital design, RTL development, and processor microarchitecture.
 
-I had initially made this thing for eYRC 2026-27 and now I passed a few files through AI and made it work for vivado. Mainly ram instantiation files were parsed through AI to get the code.
+## Project Background and Acknowledgement
 
-It must be noted that the testbench is not my creation and was designed by eYRC organizing team and I merely parsed it through an AI to make it work for vivado.
+This processor was originally developed as part of my participation in eYRC 2026-27.
+
+The original implementation was subsequently adapted for Xilinx Vivado compatibility. AI-assisted tools were used during the adaptation of certain memory instantiation modules and simulation infrastructure.
+
+The original testbench was provided by the eYRC organizing team. I adapted it for compatibility with Vivado XSim; the testbench itself is not my original work.
+
+The RTL implementation and subsequent modifications are documented in this repository.
 
 ## Architecture
 
